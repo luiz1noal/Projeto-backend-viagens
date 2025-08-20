@@ -1,0 +1,26 @@
+4️⃣ Rotas (CRUD)
+
+GET /api/viagens → lista todas as viagens
+→ Pega o array do JSON e devolve com res.json()
+
+GET /api/viagens/:id → busca viagem específica
+→ Procura no array usando .find() com id da URL
+
+POST /api/viagens → cria viagem
+→ Pega os dados do req.body, cria um objeto, adiciona ao array, e salva no JSON
+
+PUT /api/viagens/:id → atualiza viagem
+→ Procura pelo id, atualiza os campos desejados, salva no JSON
+
+DELETE /api/viagens/:id → remove viagem
+→ Filtra o array para remover o id correspondente, salva no JSON
+
+5️⃣ Dicas importantes
+
+Sempre ler o JSON antes de mexer no array.
+
+Sempre salvar o array depois de adicionar/atualizar/deletar.
+
+Para o POST, gere o id igual ao que você fez com usuários (último id + 1).
+
+Lembre de validar se o usuarioId existe no arquivo usuarios.json antes de criar a viagem.
